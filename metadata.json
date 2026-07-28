@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Juros Compostos",
+  "description": "Calculadora e simulador de juros compostos com gráfico de evolução, tabela detalhada e guia explicativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
